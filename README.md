@@ -484,14 +484,11 @@ p
 
 
 ## OUTPUT:
-
-[text](<Screenshot 2026-12-17 191225.png>) !
-
-[text](<Screenshot 2026-12-17 191233.png>) !
-
-[text](<Screenshot 2026-12-17 191241.png>) !
-
-[text](<Screenshot 2026-12-17 191253.png>) !
+ 
+ ![alt text](<Screenshot 2026-12-17 191225.png>)
+! [alt text](<Screenshot 2026-12-17 191233.png>) 
+! [alt text](<Screenshot 2026-12-17 191241.png>)
+! [alt text](<Screenshot 2026-12-17 191253.png>)
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
